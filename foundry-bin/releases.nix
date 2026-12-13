@@ -1,23 +1,23 @@
 {
   version = "0.0.0";
-  timestamp = "2026-12-11T05:47:00Z";
+  timestamp = "2026-12-12T00:11:13Z";
 
   sources = {
     "x86_64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-112654af25419817181f601353043712cad8f3c8/foundry_nightly_linux_amd64.tar.gz";
-      sha256 = "1a44pl40wyn2rvvxrbr35a673pv1waqpd0y8a36zsqbzyw65ir63";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-e7e5168f8e9abe954b2b17aba15c84ddabb629bf/foundry_nightly_linux_amd64.tar.gz";
+      sha256 = "0w526vmzdx1vq0xhpysg5cmz20zm9xd4k774qxlvc5b7m2l1md97";
     };
     "aarch64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-112654af25419817181f601353043712cad8f3c8/foundry_nightly_linux_arm64.tar.gz";
-      sha256 = "08c4pgy3llxsg3id616fh9iwas1ddxqxk5flzcvvhi5y8qaaqyzq";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-e7e5168f8e9abe954b2b17aba15c84ddabb629bf/foundry_nightly_linux_arm64.tar.gz";
+      sha256 = "12kb3gm72qn3452z7w3vln073awmpy5p982jyp4xz04lh83z0hgs";
     }; 
     "x86_64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-112654af25419817181f601353043712cad8f3c8/foundry_nightly_darwin_amd64.tar.gz";
-      sha256 = "130mj271zb90psyczrz8j24k7r5qi4gf422sy5i8dq2lbwvp914n";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-e7e5168f8e9abe954b2b17aba15c84ddabb629bf/foundry_nightly_darwin_amd64.tar.gz";
+      sha256 = "0pbxr3ms857p6xlza5gjzvryr0kd3y5vg5i1vk1sqbs897hgd9z3";
     };
     "aarch64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-112654af25419817181f601353043712cad8f3c8/foundry_nightly_darwin_arm64.tar.gz";
-      sha256 = "0rjwgaqmbnqqlrw4f84kdgxappj8a556wcvxr16fwfxkdr3i3a2k";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-e7e5168f8e9abe954b2b17aba15c84ddabb629bf/foundry_nightly_darwin_arm64.tar.gz";
+      sha256 = "07r2v8374p0kx8133mjmqip2wd79yx9c4mjnrh39bhpak300lfkb";
     };
   };
 }
