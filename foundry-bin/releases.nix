@@ -1,23 +1,23 @@
 {
-  version = "1.10.1";
-  timestamp = "2026-11-26T18:06:46Z";
+  version = "1.11.0";
+  timestamp = "2026-12-17T14:28:52Z";
 
   sources = {
     "x86_64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_linux_amd64.tar.gz";
-      sha256 = "030h15znfm4w5d63yjv76dsalwb0jqhzhki5f5azdbqy31mijmy9";
+      url = "https://github.com/foundry-rs/foundry/releases/download/v1.11.0/foundry_v1.11.0_linux_amd64.tar.gz";
+      sha256 = "0hpi6xj63zizfxf3lfpk6j4i1fcv1i7r4km8fnf8az74m9rs4s9z";
     };
     "aarch64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_linux_arm64.tar.gz";
-      sha256 = "1afisn47bx7ngnavl82nzp1rp6wr9npxni8p7fxip4q56jwvq396";
+      url = "https://github.com/foundry-rs/foundry/releases/download/v1.11.0/foundry_v1.11.0_linux_arm64.tar.gz";
+      sha256 = "1s9gpbvrm7ajylii867l4n5hhxdvpxhy68y01a1vbpx0cnvin4nw";
     }; 
     "x86_64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_darwin_amd64.tar.gz";
-      sha256 = "112kshvshwsgipz2mz0l4hfzvqlybkc119zsa9m02k759gr7h12p";
+      url = "https://github.com/foundry-rs/foundry/releases/download/v1.11.0/foundry_v1.11.0_darwin_amd64.tar.gz";
+      sha256 = "08pkazrwmxhyp91g90hahlyqgkfx9jpcjxb31qjfghwf8ilwrsbj";
     };
     "aarch64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_darwin_arm64.tar.gz";
-      sha256 = "0x19xlljfz9fynhr67gclfqw7wxz6b8wp6nfz0ay6sb6kdai971i";
+      url = "https://github.com/foundry-rs/foundry/releases/download/v1.11.0/foundry_v1.11.0_darwin_arm64.tar.gz";
+      sha256 = "0ll3k45ziy7skb2hz5v5qf4kag6y9xyy8lrjsybw6npxxs8vxz90";
     };
   };
 }
