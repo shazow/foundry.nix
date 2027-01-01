@@ -1,23 +1,23 @@
 {
   version = "0.0.0";
-  timestamp = "2026-12-29T00:35:26Z";
+  timestamp = "2026-12-31T05:44:34Z";
 
   sources = {
     "x86_64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-a12ab47d6f0d7bf8383d11b19ac2d4edabd4982d/foundry_nightly_linux_amd64.tar.gz";
-      sha256 = "03m6379mz8lnmk3v4kbaqm3fbgl6qyjpljf8x2akad1xfc6qkq0q";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-b66b84675c5ee21c7e21d39f9a9c3bdddd7b20eb/foundry_nightly_linux_amd64.tar.gz";
+      sha256 = "0sjwaajr9ixx353mkzgl96f10sajl35wb2mwc7wp8fnq8zqv4zaa";
     };
     "aarch64-linux" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-a12ab47d6f0d7bf8383d11b19ac2d4edabd4982d/foundry_nightly_linux_arm64.tar.gz";
-      sha256 = "00dmv2nynkdv6w4aq9wbdf1az92apikcz7apfamy0f830mar3vwp";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-b66b84675c5ee21c7e21d39f9a9c3bdddd7b20eb/foundry_nightly_linux_arm64.tar.gz";
+      sha256 = "0hrz4nkqfpnw33jw2y1l8kzf0wcgi3r4dclzda4yybch68zv8994";
     }; 
     "x86_64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-a12ab47d6f0d7bf8383d11b19ac2d4edabd4982d/foundry_nightly_darwin_amd64.tar.gz";
-      sha256 = "1yfxldw6xmm9p7wphhnlphfmswl2895v8ga12pv28pc8slv3my1k";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-b66b84675c5ee21c7e21d39f9a9c3bdddd7b20eb/foundry_nightly_darwin_amd64.tar.gz";
+      sha256 = "0q5xh9xk8x2sdbkyiw30yia2kyaw7qxjcqrp0ngkmzs8p1srj6j7";
     };
     "aarch64-darwin" = {
-      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-a12ab47d6f0d7bf8383d11b19ac2d4edabd4982d/foundry_nightly_darwin_arm64.tar.gz";
-      sha256 = "1h8sx5m5s5k602ldh8g0c2j32q5mmzqkni06xwwcxgvb6pfnbfwy";
+      url = "https://github.com/foundry-rs/foundry/releases/download/nightly-b66b84675c5ee21c7e21d39f9a9c3bdddd7b20eb/foundry_nightly_darwin_arm64.tar.gz";
+      sha256 = "0r380vy1rnc29j4yq3wmzidxp9b5h0wx3x2bg95n798zg47bsn45";
     };
   };
 }
